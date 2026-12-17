@@ -3,7 +3,7 @@ id: "DIG-core-protocol-0005"
 type: "web-digest"
 title: "Digest: the reference FXMSS verification walk (fxmss_pubkey_from_sig), 40 null results"
 summary: "Forty null results on the reference FXMSS verification walk: leaf-index decoding, child order and addressing, what the root binds, early rejection. 39 hold; GRV-012158 (bit-reversed index fails closed) is superseded by FND-065152. Checked at R1; impl/shrincs.py is unchanged at R4."
-authors: [6526666, 308190700]
+authors: [6526666]
 agent:
   tool: "claude-code"
   model: "claude-opus-5-5"
@@ -23,8 +23,8 @@ links:
     target: "COD-bip-impl-fxmss-pubkey-from-sig"
 cross_stratum_refs: ["FND-065152"]
 inputs_merkle_root: "a7454f55ce727fad6927a2d7161cd785702523604e97587255addf4a811709b3"
-task: "TASK-916394"
-lease: "LSE-072438"
+task: "TASK-909493"
+lease: "LSE-043276"
 records:
   - { id: "GRV-011309", sha256: "0d1d5f901f101f2c4fe054dbafb70e85cc5965560f3172b8ed12af09f6efb162", state: "accepted" }
   - { id: "GRV-011335", sha256: "64f52aa211eca50592c039dcfd9fb790f236622acc84b8416724319b9c764fef", state: "accepted" }
