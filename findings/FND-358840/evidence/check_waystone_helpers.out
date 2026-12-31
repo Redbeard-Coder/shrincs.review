@@ -1,0 +1,9 @@
+python blocks: 4
+has import hashlib: False  ser_script def: False
+as written -> NameError name 'ser_script' is not defined
+with hashlib only -> NameError name 'ser_script' is not defined
+ser_script only -> NameError name 'hashlib' is not defined
+len 34 5220
+0 roundtrip ok True cb len 65
+1 roundtrip ok True cb len 65
+2 roundtrip ok True cb len 33
