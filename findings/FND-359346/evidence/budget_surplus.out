@@ -1,0 +1,11 @@
+0x1 no SHRINCS part min surplus 16 max 16
+0x2 no SHRINCS part min surplus 2 max 2
+0x3 no SHRINCS part min surplus 16 max 16
+0x40 S 0..20000 min surplus 2 max 4
+0x40 S 548..5800 (valid, element under 6000) min surplus 4 max 4
+0x41 S 0..20000 min surplus 16 max 18
+0x41 S 548..5800 (valid, element under 6000) min surplus 18 max 18
+0x42 S 0..20000 min surplus 2 max 4
+0x42 S 548..5800 (valid, element under 6000) min surplus 4 max 4
+0x43 S 0..20000 min surplus 16 max 18
+0x43 S 548..5800 (valid, element under 6000) min surplus 18 max 18
