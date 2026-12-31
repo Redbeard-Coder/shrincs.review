@@ -1,0 +1,12 @@
+docstring: ['Each leaf_version must have active P2MR rules that the wallet implements.']
+0x0 output ok len 34 control block first byte 0x0
+0x50 output ok len 34 control block first byte 0x50
+0x51 output ok len 34 control block first byte 0x51
+0xba output ok len 34 control block first byte 0xba
+0xbf output ok len 34 control block first byte 0xbf
+0xc0 output ok len 34 control block first byte 0xc0
+0xc1 output ok len 34 control block first byte 0xc1
+0xc2 output ok len 34 control block first byte 0xc2
+0xff output ok len 34 control block first byte 0xff
+0x100 ValueError
+-0x1 ValueError
