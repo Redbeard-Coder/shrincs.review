@@ -1,0 +1,43 @@
+# bip-wayscript.md blob bbe36819e707c2c717e83e26086d982b05427224 at 411ae09456b2; static reading, no code run
+## Test Vectors section (L301-313):
+## Test Vectors
+
+TK.
+Test vectors must include:
+
+- spends with undefined key types such as `0x00`, `0x04`, and `0x05` (the secp256k1 bit with an undefined bit), which succeed at consensus as unknown key types;
+- spends with key type `0x01` whose signature has no hash type byte or was made for the [BIP342] message with `key_version` `0x00`, which fail;
+- spends where one input checks two hybrid keys of the same type that share their first component key, and a signature made for one key fails for the other;
+- spends with hybrid key types whose component keys or signatures are in another order, which fail;
+- spends of a leaf that appears at two depths of the tree, where a signature made with one Merkle path fails with the other;
+- transactions where an annex is added to, removed from, or changed on another P2MR input, which invalidates signatures without `SIGHASH_ANYONECANPAY` but not signatures with it;
+- a P2MR input whose annex is the single byte `0x50`, whose message differs from that of the same input without an annex;
+- inputs spending P2TR, P2A, and other outputs whose last witness element starts with `0x50`, which do not change the message.
+
+## grep -n -i -E 'large|6,?000|520|OP_SHA256|OP_DUP|OP_SIZE' on lines 301-313 (expect none):
+(no match)
+
+## the rule and its table (L201-223):
+2. **Large elements.**
+   An element larger than 520 bytes is a *large element*.
+   - An element of the initial stack larger than 6,000 bytes fails the script,
+     in place of the 520-byte limit of BIP342.[^size-cap][^size-cap-value][^chunking]
+     The 520-byte limit on pushes in the script is unchanged,
+     so large elements only come from the witness.
+   - An executed opcode other than `OP_SIZE`,[^op-size] `OP_CHECKSIG`, `OP_CHECKSIGVERIFY` and `OP_CHECKSIGADD` fails if it reads or copies a large element.[^large-elements][^large-element-caching][^large-element-use]
+     An opcode *reads* an element if replacing the element with a different one, of any length,
+     would change what the opcode does other than putting the replacement where the original would have been:
+     for example, a value it pushes, whether it pushes an element, the branch it takes, or whether it fails.
+     An opcode *copies* an element if, afterwards, that one element is in more than one position on the stack and alternate stack.
+     Moving or removing a large element is allowed.[^large-element-moves]
+     Among the other opcodes of BIP342, this means:
+
+     | Opcode | Fails if any of these is a large element |
+     |---|---|
+     | `OP_DROP`, `OP_2DROP`, `OP_NIP`, `OP_SWAP`, `OP_2SWAP`, `OP_ROT`, `OP_2ROT`, `OP_TOALTSTACK`, `OP_FROMALTSTACK`, `OP_DEPTH` | none |
+     | `OP_TUCK` | the top element |
+     | `OP_OVER` | the second element |
+     | `OP_2OVER` | the third and fourth elements |
+     | `OP_PICK` | the top element (*n*) and the element it copies |
+     | `OP_ROLL` | the top element (*n*) |
+     | any other | any operand |
