@@ -1,0 +1,6 @@
+required vector kinds: 8 lines 306 - 313
+items that mention an empty signature: []
+items that mention key_data length or an unknown-type check with an empty sig: []
+rows where the faulty variant agrees with the spec: 6 (all non-empty sig)
+rows where it differs: 6 (all empty sig): [('0x0', True), ('0x4', True), ('0x5', True), ('0x80', True), ('0xff', True), ('0x45', True)]
+the L306 vector kind (success for undefined types) uses a non-empty sig, so the faulty variant passes it
