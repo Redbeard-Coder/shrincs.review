@@ -1,0 +1,6 @@
+h>12 differs from the spec on headers present in the vectors: none -> passes every row
+h<7 differs from the spec on headers present in the vectors: none -> passes every row
+7..12 differs from the spec on headers present in the vectors: none -> passes every row
+h>14 differs from the spec on headers present in the vectors: none -> passes every row
+h>15 (accept 0x0F) differs from the spec on headers present in the vectors: ['0xf']
+headers 0x07, 0x0C-0x0E present: []

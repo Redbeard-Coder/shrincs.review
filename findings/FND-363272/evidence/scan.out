@@ -1,0 +1,53 @@
+103
+secret key [((66, 4), 1), ((66, 9), 1), ((66, 16), 31), ((66, 18), 1), ((66, 20), 39), ((66, 21), 1), ((66, 28), 1), ((66, 48), 1), ((66, 80), 1), ((66, 148), 1)]
+public key [((66, 3), 1), ((66, 8), 24), ((66, 9), 21), ((66, 10), 14), ((66, 11), 26), ((66, 15), 1), ((66, 26), 1), ((66, 41), 1), ((66, 73), 1), ((66, 136), 1)]
+signature [((131, 14), 1), ((131, 18), 1), ((131, 24), 12), ((131, 25), 15), ((131, 26), 12), ((131, 27), 10), ((131, 28), 12), ((131, 29), 5), ((131, 30), 9), ((131, 31), 11), ((131, 59), 1), ((131, 88), 1), ((131, 158), 1)]
+67 sk  pk 08 sig 1C FALSE wrong message
+68 sk  pk 08 sig 1A FALSE negated public key (bit 1 of pk[0] is flipped)
+69 sk  pk 08 sig 1C FALSE negated s value
+70 sk  pk 0A sig 18 FALSE negated R (bit 1 of sig[0] is flipped)
+71 sk  pk 08 sig 1C FALSE public key not on the curve
+72 sk  pk 09 sig 1A FALSE X coordinate of public key is equal to the field size, bit 1 of pk[0] is 0
+73 sk  pk 0B sig 18 FALSE X coordinate of public key is equal to the field size, bit 1 of pk[0] is 1
+74 sk  pk 03 sig 1B FALSE bit 3 of pk[0] (contains a point) is not set
+75 sk  pk 0F sig 1A FALSE bit 2 of pk[0] (bit 520 of a scalar) is set
+76 sk  pk 1A sig 1F FALSE bit 4 of pk[0] (contains a scalar) is set
+77 sk  pk 29 sig 18 FALSE bit 5 of pk[0] is set
+78 sk  pk 49 sig 18 FALSE bit 6 of pk[0] is set
+79 sk  pk 88 sig 19 FALSE bit 7 of pk[0] is set
+80 sk  pk 0B sig 18 FALSE x(R) is not an X coordinate on the curve
+81 sk  pk 09 sig 19 FALSE x(R) is equal to the field size
+82 sk  pk 09 sig 1F FALSE s is equal to the curve order
+83 sk  pk 0B sig 1C FALSE k is 0 and x(R) is encoded as 0: sG - eP is infinite, but R is the point with X coordinate
+84 sk  pk 0B sig 12 FALSE bit 3 of sig[0] (contains a point) is not set
+85 sk  pk 0B sig 0E FALSE bit 4 of sig[0] (contains a scalar) is not set
+86 sk  pk 09 sig 3B FALSE bit 5 of sig[0] is set
+87 sk  pk 0B sig 58 FALSE bit 6 of sig[0] is set
+88 sk  pk 0A sig 9E FALSE bit 7 of sig[0] is set
+89 sk  pk 0A sig 1A FALSE bit 520 of x(R) is flipped
+90 sk  pk 08 sig 19 FALSE bit 520 of s is flipped
+91 sk 10 pk  sig   secret key is zero
+92 sk 14 pk  sig   secret key is equal to the curve order
+93 sk 14 pk  sig   secret key is larger than the curve order (it would be valid if reduced modulo n)
+94 sk 14 pk  sig   secret key is 2^521 - 1, the largest value that can be encoded
+95 sk 04 pk  sig   bit 4 of sk[0] (contains a scalar) is not set
+96 sk 15 pk  sig   bit 0 of sk[0] (bit 520 of an X coordinate) is set
+97 sk 12 pk  sig   bit 1 of sk[0] (parity of a Y coordinate) is set
+98 sk 1C pk  sig   bit 3 of sk[0] (contains a point) is set
+99 sk 30 pk  sig   bit 5 of sk[0] is set
+100 sk 50 pk  sig   bit 6 of sk[0] is set
+101 sk 94 pk  sig   bit 7 of sk[0] is set
+102 sk 09 pk  sig   a public key instead of a secret key
+P 0 08 66 X is zero and Y is even
+P 1 0A 66 X is zero and Y is odd
+P 2 00 66 invalid header
+P 3 09 66 X is equal to the field size (X mod p = 0 would be valid), bit 1 of the header is 0
+P 4 0B 66 X is equal to the field size (X mod p = 0 would be valid), bit 1 of the header is 1
+P 5 09 66 X is p - 1, the largest valid X coordinate, and Y is even
+P 6 0B 66 X is p - 1, the largest valid X coordinate, and Y is odd
+P 7 09 66 X is 2^520, whose only set bit is in the header, and Y is even
+P 8 0B 66 X is 2^520, whose only set bit is in the header, and Y is odd
+P 9 08 66 X is 3, the smallest value that is not an X coordinate on the curve, bit 1 of the header i
+P 10 0A 66 X is 3, the smallest value that is not an X coordinate on the curve, bit 1 of the header i
+P 11 09 66 X is 2^520 + 4, the smallest value with bit 520 set that is not an X coordinate on the cur
+P 12 09 66 X is p - 4, the largest value below p that is not an X coordinate on the curve
