@@ -1,0 +1,4 @@
+test-vectors.csv 103 rows
+(seckey,pubkey,sig bytes,result): count {(66, 66, 131, 'TRUE'): 66, (0, 66, 131, 'TRUE'): 1, (0, 66, 131, 'FALSE'): 24, (66, 0, 0, ''): 12}
+point-test-vectors.csv 13 rows
+point lengths [66]

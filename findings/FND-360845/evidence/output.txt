@@ -1,0 +1,8 @@
+# command: sbx.sh sandbox-scratch/g-9422 src-cache/ext-waystone-pr3-secp521r1 python3 -I /work/check_lengths.py (no network, source read-only)
+# output:
+off-curve pk (66), sig 131 -> False
+off-curve pk (66), sig 130 -> raises ValueError The signature must be a 131-byte array.
+off-curve pk (66), sig 132 -> raises ValueError The signature must be a 131-byte array.
+pk 65, sig 131 -> raises ValueError The public key must be a 66-byte array.
+pk 67, sig 131 -> raises ValueError The public key must be a 66-byte array.
+pk 65, sig 130 -> raises ValueError The public key must be a 66-byte array.
