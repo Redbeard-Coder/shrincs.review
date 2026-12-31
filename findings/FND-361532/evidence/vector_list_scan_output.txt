@@ -1,0 +1,10 @@
+required vector kinds: 8 from line 306 to 313
+306 - 
+307 - 
+308 - 
+309 - 
+310 - 
+311 - | annex
+312 - | annex
+313 - 
+items about annexes that also mention a leaf version: 0
