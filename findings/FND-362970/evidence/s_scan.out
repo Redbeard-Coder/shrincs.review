@@ -1,0 +1,7 @@
+n bits 521 b from spec
+0*G is O: True
+1*G == G: True
+n*G is O: True
+(n-1)*G == (x(G), p-y(G)): True
+(n-1)*G + G is O: True
+vectors 103 with s = 0: [] with s >= n: ['82']
