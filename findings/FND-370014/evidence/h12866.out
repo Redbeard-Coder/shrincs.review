@@ -1,0 +1,8 @@
+reference verification rows matching expected: 91 mismatching: 0
+inf_mutant verification rows matching expected: 91 mismatching: 0
+reject_mutant verification rows matching expected: 91 mismatching: 0
+rows with an X = 0 public key: 0
+pk header 0x08: reference=False inf_mutant=True reject_mutant=False sig=18c6858e06b70404e9cd...
+pk header 0x0a: reference=False inf_mutant=True reject_mutant=False sig=18c6858e06b70404e9cd...
+point row 0 X is zero and Y is even reference decodes to X=0: True
+point row 1 X is zero and Y is odd reference decodes to X=0: True
