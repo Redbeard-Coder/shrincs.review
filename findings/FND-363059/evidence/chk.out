@@ -1,0 +1,5 @@
+p==2^521-1 True n bits 521 2^256<n True
+2^521-n bits 259 log2 Pr[k>=n] -262.4937177174057
+cap True
+Pr[a_i=0] = 2^-128; BIP340 range 1..n-1 excludes 0
+a_i*e_i bits <= 384
