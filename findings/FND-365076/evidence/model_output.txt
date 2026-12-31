@@ -1,0 +1,12 @@
+OP_SUCCESSx opcode count in the BIP342 set (L57): 87 ; 0xbb = 187 in set: True
+leaf bytes: 00ac63bb4c  control (no OP_SUCCESS): 00ac634c
+case                                           BIP342 order (spec)        push-check-first variant   limits-before-decode variant  
+leaf, 10,000-byte element, 1,500 elements      success                    fail (truncated push)      fail (initial stack limit)    
+leaf, 520-byte element, 3 elements             success                    fail (truncated push)      success                       
+control, 10,000-byte element, 1,500 elements   fail (truncated push)      fail (truncated push)      fail (initial stack limit)    
+control, 520-byte element, 3 elements          fail (truncated push)      fail (truncated push)      fail (truncated push)         
+leaf, 10,000-byte element, 1,500 elements -> push-first variant differs: True ; limits-first variant differs: True
+leaf, 520-byte element, 3 elements -> push-first variant differs: True ; limits-first variant differs: False
+required vector kinds: 8 at lines 306 - 313
+kinds mentioning OP_SUCCESS / truncated push / initial stack / opcode: []
+whole-file lines naming OP_SUCCESS: [507]
