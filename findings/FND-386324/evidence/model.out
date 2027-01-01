@@ -1,0 +1,11 @@
+pubkey             sig        spec                                         M1 same  M2 same 
+empty              empty      fail                                         False    False   
+empty              non-empty  fail                                         True     False   
+t=0x00             empty      push empty vector                            True     True    
+t=0x00             non-empty  push 0x01 (unknown type, verification skipped) True     True    
+t=0x01 + 32B       empty      push empty vector                            True     True    
+t=0x01 + 32B       non-empty  verify (defined type)                        True     True    
+t=0x04 (unknown)   empty      push empty vector                            True     True    
+t=0x04 (unknown)   non-empty  push 0x01 (unknown type, verification skipped) True     True    
+inputs where a mutant differs from the spec: [('empty', 'empty'), ('empty', 'non-empty')]
+all of them have an empty pubkey: True
